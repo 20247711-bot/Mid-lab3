@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        body{
+            background-color: gainsboro;
+        }
+        #container{
+            width: 1000px;
+            margin :auto;
+            padding-top: 30px;
+        }
+        #container #banner{
+            width: 1000px;
+            height: 200px;
+        }
+        #container #banner img{
+            width: 1000px;
+            height: 200px;
+            border-radius:15px ;
+        }
+        #container #body-content #menu{
+            width:200px;
+            height: 500px;
+            float: left;
+        }
+        #container #body-content #content{
+            width:800px;
+            height: 500px;
+            float:right;
+        }
+        #container #body-content #menu ul li{
+            list-style-type: none;
+            font-size: 15px;
+        }
+        
+        #container #content ul li {           
+            list-style-type: none;
+            display: inline;
+            font-size: 15pt;
+            text-align: center;
+        }
+        #container #content ul li a{
+            text-decoration: none;
+            text-align: center;
+        }
+        #container #content img{
+            width:400px;
+            height: 500px;
+            float: left;
+        }
+        
+        #container #content #games img{
+            width:400px;
+            height: 500px;
+            float:right;
+        }
+    </style>
+</head>
+<body>
+    <div id = "container">
+        <div id = "banner">
+            <img src = "Images/banner.png">
+        </div>
+        <div id = "body-content">
+            <div id = "menu">
+                <ul>
+                    <li><a href = "index.html">Home</a></li>
+                    <li><a href = "about.html">About</a></li>
+                    <li>Contact us: <br><a href = "mailto:someone@example.com">20247711@s.ubaguio.edu<br> </a> +63 09107040531</li>
+                </ul>
+
+            </div>
+            <div id = "content">
+                <ul>
+                    <li>
+                        <a href = "tourist.html">Tourist Spots</a>
+                    </li>
+                    <li>
+                        <a href = "games.html">Games</a>
+                    </li>
+                 </ul>
+                 <img src = "Images/tourist.jpg">
+                 <div id = "games">
+                    <img src ="Images/OIP.webp">
+                 </div>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
